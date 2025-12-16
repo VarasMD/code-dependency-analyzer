@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Project specific
+app/storage/
+app/temp_work/
+
+# Mac
+.DS_Store
+
+# Docker (if you mapped local volumes)
+postgres_data/
+redis_data/
